@@ -19,10 +19,11 @@ StringBuffer 存值时 使用父类AbstractStringBuilder的 char[] value;值可�
 ```
 * StringBuilder
 ```
-StringBuilder与StringBuffer 源码大致一致，只是没有使用关键词synchronized，所以线程不安全，执行速度快
+StringBuilder与StringBuffer 源码大致一致
+只是没有使用关键词synchronized，所以线程不安全，执行速度快
 StringBuilder存值时使用父类AbstractStringBuilder的 char[] value;值可变
 ``` 
 ## 总结
-1.如果要操作少量的数据用 = String
-1.单线程操作字符串缓冲区 下操作大量数据 = StringBuilder
-1.多线程操作字符串缓冲区 下操作大量数据 = StringBuffer
+1. 如果要操作少量的数据用 = String
+1. 单线程操作字符串缓冲区 下操作大量数据 = StringBuilder
+1. 多线程操作字符串缓冲区 下操作大量数据 = StringBuffer
