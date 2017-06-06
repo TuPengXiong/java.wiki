@@ -1,6 +1,5 @@
-package com.aidai.loanst.controller.admin;
 
-/**
+
  * 一、当两个并发线程访问同一个对象object中的这个synchronized(this)同步代码块时，
  * 一个时间内只能有一个线程得到执行。
  * 另一个线程必须等待当前线程执行完这个代码块以后才能执行该代码块。
@@ -19,7 +18,8 @@ package com.aidai.loanst.controller.admin;
  * 五、 同一个类的不同对象，都可以访问synchronized(this)同步代码块
  * 
  * 六、 同步块锁的是同一个对象时 ，其它线程对该object对象所有同步代码部分的访问都被暂时阻塞
- * 
+``` 
+/**
  * @ClassName: SynchronizedRunnable
  * @Description: TODO(这里用一句话描述这个类的作用)
  * @author tupx
@@ -225,3 +225,4 @@ public class SynchronizedRunnable implements Runnable {
 		
 	}
 }
+``` 
