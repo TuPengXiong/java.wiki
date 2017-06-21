@@ -19,3 +19,45 @@ public class Solution {
     }
 }
 ```
+```
+/**
+ * Definition for singly-linked list.
+ * public class ListNode {
+ *     int val;
+ *     ListNode next;
+ *     ListNode(int x) { val = x; }
+ * }
+ */
+public class Solution {
+    public ListNode addTwoNumbers(ListNode l1, ListNode l2) {
+          int l1Val = l1.val;
+          int l2Val = l2.val;
+          ListNode returnNode = new ListNode((l1Val+l2Val)%10);
+          ListNode l1NextNode = l1.next;
+          ListNode l2NextNode = l2.next;
+          ListNode returnNextNode = returnNode;
+          int pre = (l1Val+l2Val)/10;
+         
+          while(l1NextNode!=null || l2NextNode!=null){
+              l1Val = 0;
+              l2Val = 0;
+              if(l1NextNode != null){
+                  l1Val = l1NextNode.val;
+                  l1NextNode = l1NextNode.next;
+              }
+              if(l2NextNode != null){
+                  l2Val = l2NextNode.val;
+                  l2NextNode = l2NextNode.next;
+              }
+              returnNextNode.next = new ListNode((l1Val+l2Val+pre)%10);
+              pre = (l1Val+l2Val+pre)/10;
+              returnNextNode =  returnNextNode.next;
+          }
+         
+          if(l1NextNode == null && l2NextNode == null && pre>0){
+              returnNextNode.next = new ListNode((l1Val+l2Val+pre)/10);
+          }
+        return returnNode;
+    }
+}
+```
