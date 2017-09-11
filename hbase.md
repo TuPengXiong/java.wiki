@@ -16,9 +16,9 @@ tar -zvxf hbase-1.2.6-bin.tar.gz
 ```
 
 ## 伪集群
-* 配置zookeeper 非必须（默认使用hbase管理的zookeeper）,配置自己的zookeeper  
-   修改 hbase-1.2.6/conf/hbase-env.sh文件
+* 配置zookeeper 非必须（默认使用hbase管理的zookeeper）,
 ```
+配置自己的zookeeper  修改 hbase-1.2.6/conf/hbase-env.sh文件
 export HBASE_MANAGES_ZK=false
 ```
 * 修改 hbase-1.2.6/conf/hbase-site.xml
