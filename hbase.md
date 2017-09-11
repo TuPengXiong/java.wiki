@@ -35,3 +35,7 @@ export HBASE_MANAGES_ZK=false
 </configuration>
 
 ```
+* 开启服务
+```
+./hbase-1.2.6/bin/start-hbase.sh
+```
