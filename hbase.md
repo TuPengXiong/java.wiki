@@ -25,12 +25,20 @@ export HBASE_MANAGES_ZK=false
 ```
 <configuration>
 	<property>
-	        <name>hbase.rootdir</name>
-        	<value>hdfs://192.168.145.129:9000/hbase</value>
+		<name>hbase.rootdir</name>
+		<value>hdfs://192.168.145.129:9000/hbase</value>
 	</property>
 	<property>
-	        <name>hbase.cluster.distributed</name>
-	        <value>true</value>
+		<name>hbase.cluster.distributed</name>
+		<value>true</value>
+	</property>
+	<property>
+		<name>hbase.zookeeper.property.clientPort</name>
+		<value>2181</value>
+	</property>
+	<property>
+		<name>hbase.zookeeper.quorum</name>
+		<value>192.168.145.129</value>
 	</property>
 </configuration>
 
