@@ -21,50 +21,17 @@ tar -zvxf hbase-1.2.6-bin.tar.gz
 ```
 export HBASE_MANAGES_ZK=false
 ```
-* 
+* 修改 hbase-1.2.6/conf/hbase-site.xml
 ```
 <configuration>
- <property>  
-  
-    <name>hbase.rootdir</name>  
-  
-    <value>hdfs://master:9099/hbase</value>  
-  
-    <description>The directory shared byRegionServers.  
-  
-    </description>  
-  
-  </property>  
-  
-  <property>  
-  
-    <name>hbase.cluster.distributed</name>  
-  
-    <value>true</value>  
-  
-  </property>  
-
-    <property>  
-  
-      <name>hbase.zookeeper.property.clientPort</name>  
-  
-      <value>2181</value>  
-  
-    </property>  
-  
-    <property>  
-  
-      <name>hbase.zookeeper.quorum</name>  
-  
-      <value>haier002,haier003,haier004</value>  
-  
-    <property>  
-  
-      <name>hbase.zookeeper.property.dataDir</name>  
-  
-      <value>/opt/zookeeper-3.4.5/dataDir</value>  
-  
-    </property>  
-   
+	<property>
+	        <name>hbase.rootdir</name>
+        	<value>hdfs://192.168.145.129:9000/hbase</value>
+	</property>
+	<property>
+	        <name>hbase.cluster.distributed</name>
+	        <value>true</value>
+	</property>
 </configuration>
+
 ```
