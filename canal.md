@@ -1,4 +1,5 @@
-# 数据日志分析canal
+# 数据日志增量分析canal [canal](https://github.com/alibaba/canal)
+
 * my.cnf
 ```
 [mysqld]
@@ -44,4 +45,8 @@ canal.instance.connectionCharset = UTF-8
 canal.instance.filter.regex = .*\\..*
 
 #################################################
+```
+
+```
+SHOW BINLOG EVENTS;
 ```
