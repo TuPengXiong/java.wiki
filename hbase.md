@@ -47,3 +47,7 @@ export HBASE_MANAGES_ZK=false
 ```
 ./hbase-1.2.6/bin/start-hbase.sh
 ```
+
+## 列簇
+[图表](https://image.lovesher.com/58caefd2486cfd27ecc15f1e3b8739c7)
+[解析](https://image.lovesher.com/627070e6055e5d104edb83edbac43a57)
