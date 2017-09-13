@@ -41,6 +41,10 @@ export HBASE_MANAGES_ZK=false
 		<name>hbase.zookeeper.quorum</name>
 		<value>192.168.145.129</value>
 	</property>
+        <property>
+           <name>hbase.master.info.port</name>
+           <value>60010</value>
+        </property>
 </configuration>
 
 ```
