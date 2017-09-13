@@ -4,6 +4,7 @@
 hbase-1.2.6-bin.tar.gz
 tar -zvxf hbase-1.2.6-bin.tar.gz
 ```
+* 依赖hadoop 
 
 ## 单机运行
 ```
@@ -46,6 +47,14 @@ export HBASE_MANAGES_ZK=false
 * 开启服务
 ```
 ./hbase-1.2.6/bin/start-hbase.sh
+```
+
+## localhost:60010 hbase管理页面 访问不了错误
+```
+关闭hdfs的安全模式
+hadoop dfsadmin -safemode leave 
+
+重新启动hbase
 ```
 
 ## 列簇
